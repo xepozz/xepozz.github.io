@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["BPC4GSUTGQ.com.xepozz.holst"],
+        "components": [
+          { "/": "/zero-balance-app/*", "?": { "from": "?*" } }
+        ]
+      }
+    ]
+  }
+}
