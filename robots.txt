@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xepozz.github.io/georgia-customs/sitemap.xml
